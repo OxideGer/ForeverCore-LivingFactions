@@ -38,6 +38,7 @@ An optional module for [ForeverCore](https://github.com/Karrz1/ForeverCore), a s
 ## What it needs
 
 - PlayerbotV2 with the changes for this module, for example `Fleet/WarBoard.h`. They are in the branch [dev-ForeverCore](https://github.com/OxideGer/ForeverCore/tree/dev-ForeverCore)
+- Optional for players: the client add-on [ForeverCore-Hub](https://github.com/OxideGer/ForeverCore-Hub), 0.3.0 beta or newer
 
 ## Install
 
@@ -63,7 +64,7 @@ World bots must be switched on in PlayerbotV2.
 
 ## State
 
-Rules are covered by unit tests. On a beta server, joining a war and the tower buff were checked in the game client. Not every feature has been played yet.
+Rules are covered by unit tests. On a beta server, joining a war and the tower buff were checked in the game client. Not every feature has been played yet. The tab in ForeverCore Hub was checked with a simulated client only.
 
 - Grudges, bounties, towers and guild records live in memory and end with a restart
 - The module never raises the bot limit. Under heavy load it ends wars and logs bots out
