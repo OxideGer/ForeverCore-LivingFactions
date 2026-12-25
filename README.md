@@ -41,9 +41,12 @@ An optional module for [ForeverCore](https://github.com/Karrz1/ForeverCore), a s
 
 ## Install
 
-The branch [dev-ForeverCore](https://github.com/OxideGer/ForeverCore/tree/dev-ForeverCore) already contains this module and everything it needs. With it, start at step 2.
+1. In your ForeverCore source folder, get the module:
 
-1. Copy `src` and `tests` into your ForeverCore source folder
+   ```
+   git clone https://github.com/OxideGer/ForeverCore-LivingFactions.git src/modules/LivingFactions
+   ```
+
 2. Configure with the module and build the worldserver:
 
    ```
@@ -67,7 +70,7 @@ Rules are covered by unit tests. On a beta server, joining a war and the tower b
 
 ## More details
 
-- [LivingFactions](src/modules/LivingFactions/README.md)
+- [LivingFactions](docs/DETAILS.md)
 
 The notes in the module folders come from the ForeverCore source. Where they differ about testing, this page is newer.
 
