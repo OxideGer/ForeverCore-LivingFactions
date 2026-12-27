@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="images/forevercore-banner.png" alt="ForeverCore - Living Factions" width="860">
+
 # Living Factions
 
 **Alliance and Horde bots that roam, hunt and go to war.**
